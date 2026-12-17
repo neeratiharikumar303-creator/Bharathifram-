@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#176b3a">
+  <meta name="description" content="BharathiFram — India's agriculture community and marketplace.">
+  <title>BharathiFram</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" aria-label="BharathiFram home"><span class="brand-mark">🌱</span><span>Bharathi<span class="brand-light">Fram</span><small>GROW • SHARE • SELL</small></span></a>
+  <select id="language" aria-label="Language"><option value="en">English</option><option value="te">తెలుగు</option><option value="hi">हिन्दी</option></select>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy"><span class="eyebrow">INDIA'S FARMER COMMUNITY</span><h1>Growing a better<br><em>tomorrow, together.</em></h1><p>Learn from farmers, share your journey and bring your harvest to market.</p><a class="primary" href="#community">Explore community <span>→</span></a></div>
+    <div class="hero-art" aria-hidden="true"><div class="sun"></div><div class="field f1"></div><div class="field f2"></div><div class="field f3"></div><div class="plant">🌾</div></div>
+  </section>
+  <section class="welcome"><div><span class="eyebrow">WELCOME TO BHARATHIFRAM</span><h2>One platform. Every farmer.</h2><p>From seeds to harvest, find practical knowledge and connect with India's farming community.</p></div><div class="stats"><div><b>🌿</b><span>Learn</span></div><div><b>🤝</b><span>Connect</span></div><div><b>🧺</b><span>Trade</span></div></div></section>
+  <section class="quick-grid">
+    <a class="quick-card" href="#community"><span>👩‍🌾</span><b>Farmer Community</b><small>Share photos, updates and ideas</small></a>
+    <a class="quick-card" href="#market"><span>🧺</span><b>Farm Marketplace</b><small>Discover farm produce</small></a>
+    <a class="quick-card" href="#doctor"><span>🩺</span><b>Farm Doctor</b><small>Get crop-care guidance</small></a>
+    <a class="quick-card" href="#tips"><span>🌱</span><b>Farming Tips</b><small>Grow with better knowledge</small></a>
+  </section>
+  <section class="section" id="community">
+    <div class="section-heading"><div><span class="eyebrow">FROM THE FIELD</span><h2>Farmer community</h2></div><button class="outline" id="showPost">＋ Create post</button></div>
+    <form class="post-form hidden" id="postForm"><label for="postText">Share an update with farmers</label><textarea id="postText" rows="3" placeholder="What is happening on your farm today?"></textarea><div class="form-row"><input id="postAuthor" placeholder="Your name (optional)"><button class="primary" type="submit">Publish post</button></div><small>Demo mode: posts are saved only on this device.</small></form>
+    <div id="posts" class="posts"><article class="post"><div class="post-avatar">🌾</div><div><b>BharathiFram team</b><small>Welcome farmers!</small><p>This is your community space. Share crop updates, ask questions and learn from one another.</p><span class="tag">Community launch</span></div></article></div>
+  </section>
+  <section class="section market" id="market"><div class="section-heading"><div><span class="eyebrow">LOCAL TO NATIONAL</span><h2>Farm marketplace</h2></div><span class="coming">COMING NEXT</span></div><div class="market-preview"><div class="produce">🥭</div><div><b>Sell your harvest</b><p>List fruits, vegetables, grains, seeds and other farm products. Buyer and delivery features will be added in the next build.</p></div></div></section>
+  <section class="section doctor" id="doctor"><div class="doctor-icon">🩺</div><div><span class="eyebrow">SMART CROP SUPPORT</span><h2>AI Farm Doctor</h2><p>Get help understanding crop symptoms. In the next build, you will be able to submit crop photos and receive guidance, with expert support for uncertain cases.</p><span class="coming">COMING NEXT</span></div></section>
+  <section class="section tips" id="tips"><span class="eyebrow">KNOWLEDGE FOR EVERY FIELD</span><h2>Farming starts with knowledge.</h2><div class="tip-grid"><div>🌳<b>Orchards</b><small>Planting and tree care</small></div><div>💧<b>Water</b><small>Irrigation practices</small></div><div>🐛<b>Crop health</b><small>Pest and disease awareness</small></div></div></section>
+</main>
+<footer><a class="brand footer-brand" href="#"><span class="brand-mark">🌱</span><span>BharathiFram<small>GROW • SHARE • SELL</small></span></a><p>Built for India's farming community.</p><small>Early prototype • Features are being developed</small></footer>
+<nav class="bottom-nav"><a class="active" href="#">⌂<small>Home</small></a><a href="#community">♧<small>Community</small></a><a href="#market">▤<small>Market</small></a><a href="#doctor">✚<small>Farm Doctor</small></a></nav>
+<script src="app.js"></script>
+</body></html>
